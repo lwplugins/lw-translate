@@ -2,9 +2,9 @@
 Contributors: lwplugins
 Tags: translation, locale, language, i18n, community
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,10 @@ Some translation repositories provide both formal and informal variants. Formal 
 The plugin calculates git blob SHA hashes of your local .mo files and compares them with the remote repository. Only genuinely changed files trigger an update notification.
 
 == Changelog ==
+
+= 1.2.7 =
+* Update: Tested up to WordPress 7.2.
+* Update: Development dependencies updated for open security advisories (build tooling only; the plugin code is unchanged).
 
 = 1.2.6 =
 * Fix: Plugins whose header declares a different text domain than their code uses get their translations: Admin Menu Editor Pro's header says `admin-menu-editor-pro`, its code loads `admin-menu-editor`, and in 1.2.5 the header domain shut out the repository's `admin-menu-editor-hu_HU.mo`. The allowed file name prefixes are now the folder name, the header's text domain and the repository folder's single shared prefix (with the same safety checks as in 1.2.5; the folder-named and header-named files are left out when counting).
